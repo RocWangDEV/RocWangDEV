@@ -1,7 +1,7 @@
-# Hi, I'm Roc 👾
+# ACHIEVEMENT UNLOCKED: YOU FOUND ME 👾
 
 [![Contribution Invaders](./space.gif)](https://rocwangdev.github.io/RocWangDEV/)
 
 [▶ Play Contribution Invaders](https://rocwangdev.github.io/RocWangDEV/)
 
-*Pain past is pleasure.*
+*404: Developer Not Found*
